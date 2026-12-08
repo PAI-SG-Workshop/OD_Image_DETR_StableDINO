@@ -1,0 +1,11 @@
+{
+ "model": "StableDINO",
+ "mAP50": 0.951,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/stabledino/configs/stabledino_r50_4scale_12ep.py",
+ "init": "config default (ImageNet backbone)",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}
